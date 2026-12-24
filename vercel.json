@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/koreksi", "destination": "/api/server?rute=koreksi" },
+    { "source": "/quest/baru", "destination": "/api/server?rute=quest/baru" },
+    { "source": "/quest/koreksi", "destination": "/api/server?rute=quest/koreksi" }
+  ]
+}
